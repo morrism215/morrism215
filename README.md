@@ -1,4 +1,4 @@
-# Hi, I'm Morris Muchiri 👋
+# Hi, I'm Morris Munene 👋
 
 I'm an electrical engineer from Kenya who also writes code. I've spent 3 years in engineering and 4 years in data annotation, working remotely on AI training projects.
 
