@@ -1,6 +1,6 @@
 # Hi, I'm Morris Munene 👋
 
-I'm an electrical engineer from Kenya who also writes code. I've spent 3 years in engineering and 4 years in data annotation, working remotely on AI training projects.
+I'm an electrical engineer from Kenya who also writes code. I currently write and debug test scenarios for AI agents: setting up the tool environment, defining pass/fail checks, and tracing failed runs through the logs. Before that I taught electrical engineering and worked with PLCs, sensors and control panels.
 
 ### What I work with
 
